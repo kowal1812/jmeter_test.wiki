@@ -1,1 +1,46 @@
-Welcome to the jmeter_test wiki!
+## Create an Azure DevOps account
+### Create a project
+
+### Create a Connections in project
+
+To add connections you have to be on your project in Azure Devops.
+Go to "**Project settings**" on the bottom of left menu and in **Pipelines** section enter into "**Service connections**".
+We add connections by clicking on the button "**Create service connection**".
+
+4 connections are required for the crux to work properly.
+* **GitHub**
+
+![git](https://user-images.githubusercontent.com/72003932/96965344-4537ae80-150c-11eb-954d-87df8e3a78fb.png)
+
+* **DockerHub** (Docker Registry) - use same "Service connection name"
+
+![dockerConn](https://user-images.githubusercontent.com/72003932/96965738-efafd180-150c-11eb-9544-c7509701df02.png)
+
+* **Kubernetes** - connection to your service on azure
+
+![kubernetes](https://user-images.githubusercontent.com/72003932/96966638-6ef1d500-150e-11eb-8438-5e20113ef0f5.png)
+
+* **ARM ** - use same "Service connection name"
+
+![mygroup](https://user-images.githubusercontent.com/72003932/96966694-93e64800-150e-11eb-9253-74a82dd9d910.png)
+
+### **Create Pipelines in Azure DevOps**
+
+In Pipelines section (left menu) click "Create Pipeline".
+Select one connect option - in our case we choosing **GitHub**.
+Select a repository from your GitHub with jmeter_test - at the begining we could use [jmeter_simple_test](https://github.com/ObjectivityLtd/jmeter_simple_test).
+In configure section you can use Yaml file from [jmeter_simple_test](https://github.com/ObjectivityLtd/jmeter_simple_test) by selecting an existing YAML file.
+
+![PIPELINE](https://user-images.githubusercontent.com/72003932/96977611-9dc37780-151d-11eb-85b3-cee0b1abc983.png)
+
+In the review section you have to set proper name to your repository:
+
+    - repository: tests
+      type: github
+      name: **insert repo name**    _example (ObjectivityLtd/jmeter_simple_test)_
+
+To add a pipeline, run it or save it by clicking on the three dots.
+
+Example run:
+
+![runP](https://user-images.githubusercontent.com/72003932/96989225-ae77eb80-1525-11eb-9e7a-983aa5a8ec81.png)
