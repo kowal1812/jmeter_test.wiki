@@ -4,6 +4,8 @@
 
 ### Create a project
 
+In Azure DevOps click on "+New Project"
+
 ### Create a Connections in project
 
 To add connections you have to be on your project in Azure Devops.
