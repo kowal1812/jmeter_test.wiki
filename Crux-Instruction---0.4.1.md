@@ -31,4 +31,13 @@ We add connections by clicking on the button "**Create service connection**".
 ### **Create Pipelines in Azure DevOps**
 
 In Pipelines section (left menu) click "Create Pipeline".
-Select one connect option - in our case we chose **GitHub**.
+Select one connect option - in our case we choosing **GitHub**.
+Select a repository from your GitHub with jmeter_test - at the begining we could use [jmeter_simple_test](https://github.com/ObjectivityLtd/jmeter_simple_test).
+In configure section you can use Yaml file from [jmeter_simple_test](https://github.com/ObjectivityLtd/jmeter_simple_test) by selecting an existing YAML file.
+
+![PIPELINE](https://user-images.githubusercontent.com/72003932/96977611-9dc37780-151d-11eb-85b3-cee0b1abc983.png)
+
+In the review section you have to set proper name to your repository:
+    - repository: tests
+      type: github
+      name: **insert repo name**    _--example (ObjectivityLtd/jmeter_simple_test)_
