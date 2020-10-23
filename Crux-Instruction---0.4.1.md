@@ -1,15 +1,15 @@
 # Instruction
+
 ## Create an Azure account
+
 ## Create an Azure DevOps account
 ### Create a project
 
 ### Create a Connections in project
 
 To add connections you have to be on your project in Azure Devops.
-
-Go to "**Project settings**" on the bottom of left menu and in **Pipelines** section enter into "**Service connections**"
-
-We add connections by clicking on the button "**New service connections**" (right top).
+Go to "**Project settings**" on the bottom of left menu and in **Pipelines** section enter into "**Service connections**".
+We add connections by clicking on the button "**Create service connection**".
 
 4 connections are required for the crux to work properly.
 * **GitHub**
@@ -24,6 +24,11 @@ We add connections by clicking on the button "**New service connections**" (righ
 
 ![kubernetes](https://user-images.githubusercontent.com/72003932/96966638-6ef1d500-150e-11eb-8438-5e20113ef0f5.png)
 
-* **ARM **- use same "Service connection name"
+* **ARM ** - use same "Service connection name"
 
 ![mygroup](https://user-images.githubusercontent.com/72003932/96966694-93e64800-150e-11eb-9253-74a82dd9d910.png)
+
+### **Create Pipelines in Azure DevOps**
+
+In Pipelines section (left menu) click "Create Pipeline".
+Select one connect option - in our case we chose **GitHub**.
