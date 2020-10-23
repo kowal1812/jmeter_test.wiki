@@ -14,12 +14,16 @@ We add connections by clicking on the button "**New service connections**" (righ
 4 connections are required for the crux to work properly.
 * GitHub
 
-![git](https://user-images.githubusercontent.com/72003932/96874923-f12eba80-1476-11eb-97fc-2df32794baee.png)
+![git](https://user-images.githubusercontent.com/72003932/96965344-4537ae80-150c-11eb-954d-87df8e3a78fb.png)
 
-* DockerHub (Docker Registry)
+* DockerHub (Docker Registry) - use same "Service connection name"
 
-
+![dockerConn](https://user-images.githubusercontent.com/72003932/96965738-efafd180-150c-11eb-9544-c7509701df02.png)
 
 * Kubernetes - connection to your service on azure
 
-* ARM 
+![kubernetes](https://user-images.githubusercontent.com/72003932/96966638-6ef1d500-150e-11eb-8438-5e20113ef0f5.png)
+
+* ARM - use same "Service connection name"
+
+![mygroup](https://user-images.githubusercontent.com/72003932/96966694-93e64800-150e-11eb-9253-74a82dd9d910.png)
