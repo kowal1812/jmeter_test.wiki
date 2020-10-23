@@ -39,8 +39,6 @@ In configure section you can use Yaml file from [jmeter_simple_test](https://git
 
 In the review section you have to set proper name to your repository:
 
-    - repository: tests
-
-      type: github
-
-      name: **insert repo name**    _--example (ObjectivityLtd/jmeter_simple_test)_
+`    - repository: tests`
+      `type: github`
+      `name: **insert repo name**    _example (ObjectivityLtd/jmeter_simple_test)_`
