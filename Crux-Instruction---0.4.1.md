@@ -2,6 +2,12 @@
 
 ## Create an Azure account
 
+### Add Kubernetes service (option necessary when using jmeter option in pipeline)
+
+Click Kubernetes service on Azure platform - > Click Add -> Select "Add Kubernetes Claster"
+
+
+
 ## Create an Azure DevOps account
 ### Create a project
 
