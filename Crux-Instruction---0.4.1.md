@@ -2,7 +2,7 @@
 
 ## Create an Azure account
 
-### Add Kubernetes service (option necessary when using jmeter option in pipeline)
+### Add Kubernetes service (option necessary when using jmeter option in pipeline - this could generate big costs)
 
 Click Kubernetes service on Azure platform - > Click Add -> Select "Add Kubernetes Claster"
 
