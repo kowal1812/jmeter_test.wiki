@@ -1,6 +1,19 @@
 # Create an Azure account
 
-### Add "Kubernetes service" (option necessary when using jmeter option in pipeline - this could generate big costs)
+If You use some VS subscription, You need to activate it:
+
+https://my.visualstudio.com/GetHelp
+
+Next in Azure platform You have to create "Azure Active Directory" or add tenant account to exists AD.
+
+Your Subscription should be on Your directory if it is pinned to another account, you need to pin it.
+
+Open Subscriptions -> Enter into your subscription -> Click "Change directory" and choose directory from drop down at right popup (screen below).  
+
+![sub](https://user-images.githubusercontent.com/72003932/97165071-68b85e80-1783-11eb-92d0-2ac6b637974a.png)
+
+
+## Add "Kubernetes service" (option necessary when using jmeter option in pipeline - this could generate big costs)
 
 Click Kubernetes service on Azure platform - > Click Add -> Select "Add Kubernetes Claster"
 
@@ -12,7 +25,7 @@ Example settings:
 ![k4-net](https://user-images.githubusercontent.com/72003932/97155220-4d465700-1775-11eb-8c1b-e1498840a16a.png)
 ![k5-inte](https://user-images.githubusercontent.com/72003932/97155224-4f101a80-1775-11eb-8332-fc1b53440560.png)
 
-### Add "Resource group" (option necessary when using jmeter-dynamic option in pipeline)
+## Add "Resource group" (option necessary when using jmeter-dynamic option in pipeline)
 
 Click "Resource group" on Azure platform -> Click Add
 
